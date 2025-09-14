@@ -27,11 +27,11 @@ void demoVariables(Function(String) updateOutput) {
   // var kota = "Jakarta";
   // result += "var kota = \"Jakarta\" → $kota\n";
 
-  const pi = 3.14159;
-  final waktuSekarang = DateTime.now();
+  // const pi = 3.14159;
+  // final waktuSekarang = DateTime.now();
 
-  result += "const pi = 3.14159 → $pi\n";
-  result += "final waktu = DateTime.now() → $waktuSekarang\n";
+  // result += "const pi = 3.14159 → $pi\n";
+  // result += "final waktu = DateTime.now() → $waktuSekarang\n";
 
   updateOutput(result);
 }
