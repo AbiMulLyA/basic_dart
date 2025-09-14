@@ -24,8 +24,8 @@ void demoVariables(Function(String) updateOutput) {
   // result += "nilai = 100 → $nilai (dynamic bisa berubah)\n";
   // result += "Tipe nilai adalah ${nilai.runtimeType}";
 
-  var kota = "Jakarta";
-  result += "var kota = \"Jakarta\" → $kota\n";
+  // var kota = "Jakarta";
+  // result += "var kota = \"Jakarta\" → $kota\n";
 
   const pi = 3.14159;
   final waktuSekarang = DateTime.now();
