@@ -1,6 +1,7 @@
 // ignore_for_file: library_private_types_in_public_api
 
 import 'package:basic_dart/course/future_either_functions.dart';
+import 'package:basic_dart/course/implement_class.dart';
 import 'package:flutter/material.dart';
 
 import 'course/basic_class.dart';
@@ -21,6 +22,7 @@ import 'course/void_functions.dart';
 void main() {
   runApp(const MyApp());
 }
+
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -133,8 +135,14 @@ class _DartLearningHomeState extends State<DartLearningHome> {
                     () => demoEnum(_updateOutput),
                   ),
                   _buildSectionButton(
-                    "15. Furete Either Function",
+                    "15. Future Either Function",
                     () => demoFutureEither(_updateOutput),
+                    
+                  ),
+                   _buildSectionButton(
+                    "16. Implement Class",
+                    () => demoImplements(_updateOutput),
+                    
                   ),
                   const SizedBox(height: 20),
                   ElevatedButton(

@@ -4,7 +4,7 @@
 void demoSwitchCase(Function(String) updateOutput) {
   String result = "=== SWITCH CASE ===\n\n";
 
-  int hari = 7;
+  int hari = 8;
   String namaHari;
 
   result += "int hari = $hari\n\n";
@@ -29,12 +29,12 @@ void demoSwitchCase(Function(String) updateOutput) {
       namaHari = "Weekend";
   }
 
-  result += "Hasil: Hari ke-$hari adalah $namaHari\n";
+  // result += "Hasil: Hari ke-$hari adalah $namaHari\n";
 
   // Additional examples - Comment/Uncomment for demo
   String jenisHari = switch (hari) {
     1 || 2 || 3 || 4 || 5 => "Hari kerja",
-    6 || 7 => "Weekend",
+    6 || 7 || 8 => "Weekend",
     _ => "Tidak valid"
   };
   result += "Jenis hari: $jenisHari\n";

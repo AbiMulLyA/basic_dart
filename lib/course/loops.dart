@@ -5,11 +5,11 @@ void demoLoops(Function(String) updateOutput) {
   String result = "=== LOOPS ===\n\n";
 
   // For loop
-  result += "For loop (1-5):\n";
-  for (int i = 1; i <= 5; i++) {
-    result += "$i ";
-  }
-  result += "\n\n";
+  // result += "For loop (1-5):\n";
+  // for (int i = 1; i < 5; i++) {
+  //   result += "$i ";
+  // }
+  // result += "\n\n";
 
   // Additional examples - Comment/Uncomment for demo
   // result += "While loop:\n";
@@ -26,11 +26,12 @@ void demoLoops(Function(String) updateOutput) {
   // }
 
   // result += "\n\nBreak & Continue (1-10, skip 5, stop 8):\n";
-  // for (int i = 1; i <= 10; i++) {
-  //   if (i == 5) continue;
-  //   if (i == 8) break;
-  //   result += "$i ";
-  // }
+  for (int i = 1; i <= 8; i++) {
+    if (i == 3) continue;
+    
+    if (i == 7) break;
+    result += "$i ";
+  }
 
   updateOutput(result);
 }

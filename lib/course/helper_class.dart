@@ -89,3 +89,85 @@ class MobilImpl extends KendaraanImpl {
     return '$merk mobil dinyalakan dengan tombol';
   }
 }
+
+
+// =================================
+// INTERFACES UNTUK DEMO IMPLEMENTS
+// =================================
+
+// 1) Interface sederhana
+abstract class Printer {
+  String printDoc(String text);
+}
+
+class ConsolePrinter implements Printer {
+  @override
+  String printDoc(String text) => "Mencetak: $text";
+}
+
+// 2) Multiple interfaces
+abstract class Terbang {
+  String terbang();
+}
+
+abstract class Renang {
+  String renang();
+}
+
+class Bebek implements Terbang, Renang {
+  @override
+  String terbang() => "Kepakan sayap pendek, melayang rendah";
+
+  @override
+  String renang() => "Mengayuh dengan kaki berselaput";
+}
+
+// 3) Interface dengan properti (getter/setter)
+abstract class Identitas {
+  String get id;
+  set id(String value);
+
+  String deskripsi();
+}
+
+class UserModel implements Identitas {
+  @override
+  String id;
+
+  UserModel(this.id);
+
+  @override
+  String deskripsi() => "User#$id";
+}
+
+// 4) Perbedaan EXTENDS vs IMPLEMENTS pada abstract class yang ada
+//    Catatan: IMPLEMENTS mewajibkan mendeklarasikan ulang SEMUA member,
+//    termasuk field/properti yang ada di interface.
+class Sepeda implements KendaraanImpl {
+  @override
+  String merk;
+
+  Sepeda(this.merk);
+
+  @override
+  void start() {
+    // simulasi start
+  }
+
+  @override
+  void stop() {
+    // simulasi stop
+  }
+
+  @override
+  String getStart() => "$merk sepeda mulai bergerak saat dikayuh";
+}
+
+// (Optional) Contoh lain multiple interfaces + properti tambahan
+class Drone implements Terbang {
+  final String model;
+  Drone(this.model);
+
+  @override
+  String terbang() => "Drone $model tinggal landas secara vertikal";
+}

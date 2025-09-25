@@ -4,9 +4,9 @@
 void demoVoidFunctions(Function(String) updateOutput) {
   String result = "=== VOID FUNCTIONS ===\n\n";
 
-  result += _sapaDunia();
+  result += _sapaDunia().toString();
   result += "\n";
-  result += _sapaOrang("Ahmad");
+  result += _sapaOrang("Agil");
 
   // Additional examples - Comment/Uncomment for demo
   // result += "\n" + _tampilkanInfo("Budi", 30);
@@ -17,11 +17,12 @@ void demoVoidFunctions(Function(String) updateOutput) {
 }
 
 String _sapaDunia() {
-  return "Halo Dunia!";
+  return  'Halo Dunia';
 }
 
 String _sapaOrang(String nama) {
-  return "Halo $nama!";
+  final namaAgil = "Arianda Agil Gilang Budiatmoko";
+  return "Halo $nama -- $namaAgil!";
 }
 
   // String _tampilkanInfo(String nama, int umur) {
